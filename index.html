@@ -1,65 +1,33 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<meta name="theme-color" content="#000000">
-
+  <meta name="theme-color" content="#0f0f0f">
+  <title>Pure Clean Pressure Washing | London, Ontario</title>
+  <meta name="description" content="Pure Clean Pressure Washing offers pressure washing, gutter cleaning, driveway cleaning, deck cleaning, patio cleaning, fence and gate washing, and eaves cleaning in London, Ontario. Free quotes: 519-636-6653.">
+  <meta property="og:title" content="Pure Clean Pressure Washing | London, Ontario">
+  <meta property="og:description" content="Driveways, decks, patios, fences, siding and gutters. Get a free quote.">
+  <meta property="og:type" content="website">
   <link rel="icon" type="image/jpeg" href="logo.jpg">
-  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;1,800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Helps Google show the business in local search -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Pure Clean Pressure Washing",
+    "telephone": "+1-519-636-6653",
+    "email": "purecleanontario@gmail.com",
+    "address": { "@type": "PostalAddress", "addressLocality": "London", "addressRegion": "ON", "addressCountry": "CA" },
+    "areaServed": "London, Ontario"
+  }
+  </script>
+
   <style>
-html, body {
-  margin: 0;
-  padding: 0;
-  background: #000;
-  overflow-x: hidden;
-}
-
-@media (max-width: 768px) {
-  header,
-  .hero,
-  .top-section {
-    padding: 20px 16px;
-    min-height: auto;
-    height: auto;
-  }
-
-  h1 {
-    font-size: 2.2rem;
-    line-height: 1.1;
-  }
-
-  nav {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 12px;
-  }
-}
-    .container.nav {
-  display: flex;
-  align-items: center;
-}
-    .menu-toggle {
-  margin-left: auto;
-}
-</style>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Pure Clean Pressure Washing</title>
-  <meta name="description" content="Pure Clean Pressure Washing offers pressure washing, gutter cleaning, driveway cleaning, deck cleaning, patio cleaning, fence and gate washing, and eaves cleaning in London, Ontario." />
-  <style>
-    :root {
-      --black: #0b0b0b;
-      --black-soft: #141414;
-      --white: #ffffff;
-      --white-soft: #f7f4ee;
-      --gold: #d4af37;
-      --gold-dark: #a9851f;
-      --gold-soft: #f2de9d;
-      --border: rgba(255, 255, 255, 0.12);
-      --shadow: 0 18px 45px rgba(0, 0, 0, 0.28);
-      --radius: 22px;
-      --max-width: 1200px;
-    }
     :root {
       --black: #0f0f0f;
       --black-soft: #1a1a1a;
@@ -67,774 +35,565 @@ html, body {
       --white-soft: #f4f4f4;
       --gold: #c7a24a;
       --gold-dark: #9b7a2e;
-      --border: rgba(255, 255, 255, 0.12);
-      --shadow: 0 18px 45px rgba(0, 0, 0, 0.28);
-      --radius: 22px;
-      --max-width: 1200px;
+      --gold-soft: #f2de9d;
+      --muted: #cfcfcf;
+      --border: rgba(255, 255, 255, 0.14);
+      --radius: 10px;
+      --display: "Barlow Condensed", "Arial Narrow", Impact, sans-serif;
+      --body: "Barlow", Arial, Helvetica, sans-serif;
     }
 
-    * {
-      box-sizing: border-box;
-      scroll-behavior: smooth;
-    }
-
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 90px; -webkit-text-size-adjust: 100%; }
     body {
       margin: 0;
-      font-family: Arial, Helvetica, sans-serif;
-      background: linear-gradient(180deg, #0b0b0b 0%, #131313 100%);
+      font: 400 1.0625rem/1.6 var(--body);
       color: var(--white);
-      line-height: 1.6;
+      background: var(--black);
+      overflow-x: hidden;
     }
+    img { display: block; max-width: 100%; }
+    a { color: inherit; text-decoration: none; }
+    button { font: inherit; color: inherit; cursor: pointer; }
+    h1, h2, h3, p { margin: 0; }
+    :focus-visible { outline: 3px solid var(--gold-soft); outline-offset: 3px; }
+    .light :focus-visible, .steps :focus-visible { outline-color: var(--black); }
 
-    img {
-      max-width: 100%;
-      display: block;
+    .container { width: min(92%, 1200px); margin: 0 auto; }
+
+    h1, h2 {
+      font-family: var(--display);
+      font-weight: 800;
+      font-style: italic;
+      text-transform: uppercase;
+      line-height: 0.95;
+      text-wrap: balance;
     }
+    h2 { font-size: clamp(2.6rem, 6vw, 4.4rem); }
+    h3 { font-family: var(--display); font-weight: 700; font-size: 1.6rem; line-height: 1.1; }
 
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
-
-    .container {
-      width: min(92%, var(--max-width));
-      margin: 0 auto;
-    }
-
-    .site-header {
-      position: sticky;
-      top: 0;
-      z-index: 1000;
-      backdrop-filter: blur(12px);
-      background: rgba(10, 10, 10, 0.92);
-      border-bottom: 1px solid var(--border);
-    }
-
-    .nav {
-      min-height: 82px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 20px;
-    }
-
-    .brand {
-      display: flex;
-      flex-direction: column;
-      gap: 3px;
-    }
-
-    .brand-title {
-      font-size: 1.35rem;
-      font-weight: 700;
-      letter-spacing: 0.03em;
-    }
-
-    .brand-subtitle {
-      font-size: 0.85rem;
-      color: #d8d8d8;
-    }
-
-    .nav-links {
-      display: flex;
-      align-items: center;
-      gap: 18px;
-      flex-wrap: wrap;
-    }
-
-    .nav-links a {
-      padding: 10px 14px;
-      border-radius: 999px;
-      transition: 0.25s ease;
-      font-weight: 600;
-    }
-
-    .nav-links a:hover,
-    .nav-links a:focus-visible {
-      background: rgba(199, 162, 74, 0.12);
-      color: var(--gold);
-      outline: none;
-    }
-
-    .nav-cta {
-      padding: 12px 18px;
-      border: 1px solid var(--gold);
-      color: var(--black);
-      background: var(--gold);
-      border-radius: 999px;
-      font-weight: 700;
-      transition: 0.25s ease;
-      box-shadow: var(--shadow);
-    }
-
-    .nav-cta:hover,
-    .nav-cta:focus-visible,
-    .button:hover,
-    .button:focus-visible,
-    .button-secondary:hover,
-    .button-secondary:focus-visible {
-      transform: translateY(-2px);
-      outline: none;
-    }
-
-    section {
-      padding: 92px 0;
-    }
-
-    .hero {
-      min-height: calc(100vh - 82px);
-      display: grid;
-      align-items: center;
-      position: relative;
-      overflow: hidden;
-    }
-
-    .hero::before {
-      content: "";
-      position: absolute;
-      inset: 0;
-      background:
-        linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.68)),
-        url('/mnt/data/1.png') center/cover no-repeat;
-      opacity: 0.55;
-      z-index: 0;
-    }
-
-    .hero-content {
-      position: relative;
-      z-index: 1;
-      width: min(760px, 100%);
-      padding: 28px 0;
-    }
-
-    .eyebrow {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      padding: 10px 16px;
-      border-radius: 999px;
-      background: rgba(255, 255, 255, 0.08);
-      border: 1px solid rgba(255, 255, 255, 0.1);
-      color: var(--gold);
-      font-weight: 700;
-      letter-spacing: 0.03em;
-      margin-bottom: 20px;
-    }
-
-    h1 {
-      margin: 0 0 18px;
-      font-size: clamp(2.5rem, 6vw, 4.8rem);
-      line-height: 1.08;
-    }
-
-    .hero p {
-      margin: 0 0 28px;
-      font-size: clamp(1rem, 2vw, 1.2rem);
-      color: #e8e8e8;
-      max-width: 650px;
-    }
-
-    .button-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 14px;
-      margin-bottom: 26px;
-    }
-
-    .button,
-    .button-secondary {
+    /* ---------- Buttons: a "wash" sweeps across on hover ---------- */
+    .button {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      padding: 14px 22px;
-      border-radius: 999px;
+      gap: 10px;
+      min-height: 54px;
+      padding: 12px 26px;
+      border: 2px solid var(--gold);
+      border-radius: var(--radius);
       font-weight: 700;
-      transition: 0.25s ease;
-    }
-
-    .button {
-      background: var(--gold);
+      font-size: 1.0625rem;
+      line-height: 1.2;
+      text-align: center;
+      white-space: nowrap;
       color: var(--black);
-      border: 1px solid var(--gold);
+      background: linear-gradient(105deg, var(--gold-soft) 0 48%, #fff 50%, var(--gold) 52%) 100% 0 / 220% 100% no-repeat;
+      transition: background-position 0.5s ease, border-color 0.3s, transform 0.15s;
     }
-
-    .button-secondary {
-      background: transparent;
+    .button:hover { background-position: 0 0; border-color: var(--gold-soft); }
+    .button:active { transform: scale(0.97); }
+    .button.outline {
       color: var(--white);
-      border: 1px solid rgba(255, 255, 255, 0.22);
+      border-color: rgba(255, 255, 255, 0.4);
+      background: linear-gradient(105deg, var(--white) 0 50%, transparent 52%) 100% 0 / 220% 100% no-repeat;
+      transition: background-position 0.5s ease, color 0.3s 0.1s, border-color 0.3s, transform 0.15s;
     }
+    .button.outline:hover { color: var(--black); background-position: 0 0; border-color: var(--white); }
+    .button svg { width: 20px; height: 20px; flex: none; }
 
-    .hero-info {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 14px;
-      color: #f0f0f0;
-      font-size: 0.96rem;
+    /* ---------- Header ---------- */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: var(--black);
+      border-bottom: 1px solid var(--border);
     }
-
-    .hero-info span {
-      padding: 10px 14px;
-      background: rgba(255, 255, 255, 0.06);
-      border: 1px solid rgba(255, 255, 255, 0.1);
-      border-radius: 999px;
-    }
-
-    .section-header {
-      margin-bottom: 34px;
-      max-width: 760px;
-    }
-
-    .section-header h2 {
-      margin: 0 0 12px;
-      font-size: clamp(2rem, 4vw, 3rem);
-      color: var(--white);
-    }
-
-    .section-header p {
-      margin: 0;
-      color: #d7d7d7;
-      font-size: 1.04rem;
-    }
-
-    .quote-banner {
-      margin-top: 28px;
-      padding: 28px;
-      border-radius: var(--radius);
-      display: flex;
-      justify-content: space-between;
-      gap: 20px;
-      align-items: center;
-      flex-wrap: wrap;
-      background: linear-gradient(120deg, rgba(212, 175, 55, 0.16), rgba(255, 255, 255, 0.04));
-      border: 1px solid rgba(212, 175, 55, 0.3);
-      box-shadow: var(--shadow);
-    }
-
-    .quote-banner h3 {
-      margin: 0 0 8px;
-      font-size: 1.6rem;
-      color: var(--white);
-    }
-
-    .quote-banner p {
-      margin: 0;
-      color: #ececec;
-    }
-
-    .work-grid {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 22px;
-    }
-
-    .work-card {
-      background: linear-gradient(180deg, rgba(255,255,255,0.04), rgba(255,255,255,0.02));
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      overflow: hidden;
-      box-shadow: var(--shadow);
-      transition: 0.28s ease;
-    }
-
-    .work-card:hover {
-      transform: translateY(-6px);
-      border-color: rgba(212, 175, 55, 0.45);
-    }
-
-    .work-image {
-      width: 100%;
-      aspect-ratio: 4 / 3;
-      object-fit: cover;
-      background: #1f1f1f;
-    }
-
-    .work-card-body {
-      padding: 20px;
-    }
-
-    .work-card h3 {
-      margin: 0 0 8px;
-      color: var(--gold);
-      font-size: 1.15rem;
-    }
-
-    .work-card p {
-      margin: 0;
-      color: #e8e8e8;
-      font-size: 0.97rem;
-    }
-
-    .services-grid {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 22px;
-    }
-
-    .card {
-      background: linear-gradient(180deg, rgba(255,255,255,0.04), rgba(255,255,255,0.02));
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      overflow: hidden;
-      box-shadow: var(--shadow);
-      transition: 0.28s ease;
-    }
-
-    .card:hover {
-      transform: translateY(-6px);
-      border-color: rgba(199, 162, 74, 0.45);
-    }
-
-    .card-image {
-      aspect-ratio: 16 / 10;
-      object-fit: cover;
-      width: 100%;
-      background: #1f1f1f;
-    }
-
-    .card-body {
-      padding: 22px;
-    }
-
-    .card h3 {
-      margin: 0 0 10px;
-      color: var(--gold);
-      font-size: 1.18rem;
-    }
-
-    .card p {
-      margin: 0;
-      color: #e6e6e6;
-      font-size: 0.98rem;
-    }
-
-    .about-strip {
-      margin-top: 26px;
-      padding: 24px;
-      border-radius: var(--radius);
-      border: 1px solid var(--border);
-      background: linear-gradient(120deg, rgba(199, 162, 74, 0.14), rgba(255, 255, 255, 0.04));
-    }
-
-    .about-strip p {
-      margin: 0;
-      font-size: 1rem;
-      color: #f2f2f2;
-    }
-
-    .contact-grid {
-      display: grid;
-      grid-template-columns: 1fr 1.15fr;
-      gap: 24px;
-      align-items: start;
-    }
-
-    .contact-panel,
-    .contact-form-wrap {
-      background: linear-gradient(180deg, rgba(255,255,255,0.04), rgba(255,255,255,0.02));
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 28px;
-      box-shadow: var(--shadow);
-    }
-
-    .contact-panel h3,
-    .contact-form-wrap h3 {
-      margin-top: 0;
-      margin-bottom: 14px;
-      font-size: 1.5rem;
-    }
-
-    .contact-list {
-      display: grid;
-      gap: 14px;
-      margin-top: 18px;
-    }
-
-    .contact-item {
-      padding: 15px 16px;
-      border-radius: 16px;
-      background: rgba(255,255,255,0.04);
-      border: 1px solid rgba(255,255,255,0.08);
-    }
-
-    .contact-item strong {
+    .nav { display: flex; align-items: center; gap: clamp(8px, 2vw, 28px); min-height: 76px; }
+    .brand { white-space: nowrap; margin-right: auto; line-height: 1.1; }
+    .brand b {
       display: block;
+      font: italic 800 1.75rem/1 var(--display);
+      text-transform: uppercase;
       color: var(--gold);
-      margin-bottom: 4px;
     }
-
-    form {
-      display: grid;
-      gap: 16px;
-    }
-
-    .field-row {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 14px;
-    }
-
-    input,
-    textarea {
-      width: 100%;
-      padding: 15px 16px;
-      border-radius: 14px;
-      border: 1px solid rgba(255,255,255,0.12);
-      background: rgba(255,255,255,0.04);
-      color: var(--white);
-      font-size: 1rem;
-      resize: vertical;
-      transition: 0.2s ease;
-    }
-
-    input::placeholder,
-    textarea::placeholder {
-      color: #cfcfcf;
-    }
-
-    input:focus,
-    textarea:focus {
-      border-color: var(--gold);
-      box-shadow: 0 0 0 4px rgba(199, 162, 74, 0.14);
-      outline: none;
-    }
-
-    textarea {
-      min-height: 180px;
-    }
-
-    .submit-note {
-      margin: 0;
-      font-size: 0.9rem;
-      color: #d3d3d3;
-    }
-
-    .site-footer {
-      border-top: 1px solid var(--border);
-      padding: 28px 0 42px;
-      color: #d9d9d9;
-    }
-
-    .footer-row {
-      display: flex;
-      justify-content: space-between;
-      gap: 16px;
-      flex-wrap: wrap;
-    }
-
-    @media (max-width: 980px) {
-      .services-grid,
-      .contact-grid,
-      .work-grid {
-        grid-template-columns: 1fr;
-      }
-    }
-
-    @media (max-width: 700px) {
-      .nav {
-        flex-direction: column;
-        align-items: flex-start;
-        padding: 14px 0 18px;
-      }
-
-      .field-row {
-        grid-template-columns: 1fr;
-      }
-
-      section {
-        padding: 74px 0;
-      }
-
-      h1 {
-        font-size: 2.5rem;
-      }
-    }
+    .brand span { font-size: 0.875rem; color: var(--muted); }
+    .nav-links { display: flex; gap: 4px; }
+    .nav-links a { white-space: nowrap; padding: 10px 14px; font-weight: 600; border-radius: var(--radius); }
+    .nav-links a:hover { color: var(--gold); }
+    .nav .button { min-height: 48px; padding: 8px 20px; }
     .menu-toggle {
-  display: none;
-  background: none;
-  border: none;
-  color: white;
-  font-size: 28px;
-  cursor: pointer;
-}
+      display: none;
+      width: 48px;
+      height: 48px;
+      padding: 0;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background: none;
+    }
+    .menu-toggle svg { display: block; margin: auto; width: 24px; height: 24px; }
 
-/* MOBILE */
-@media (max-width: 768px) {
-  .menu-toggle {
-    display: block;
-  }
+    /* ---------- Hero ---------- */
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      min-height: min(720px, calc(100vh - 77px));
+    }
+    .hero-copy {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      /* lines up with .container on the left */
+      padding: 56px 48px 56px max(4vw, calc((100vw - 1200px) / 2));
+    }
+    h1 { font-size: clamp(3.3rem, 7vw, 6.4rem); line-height: 0.9; }
+    h1 em { font-style: inherit; color: var(--gold); }
+    .hero-copy p { margin: 24px 0 32px; max-width: 32em; font-size: 1.1875rem; color: #e6e6e6; }
+    .button-row { display: flex; flex-wrap: wrap; gap: 14px; }
 
-  .nav-links {
-    display: none;
-    position: absolute;
-    top: calc(100% + 10px);
-    right: 20px;
-    left: auto;
-    background: black;
-    flex-direction: column;
-    padding: 15px;
-    border-radius: 10px;
-    gap: 12px;
-  }
+    .wash {
+      position: relative;
+      min-height: 420px;
+      overflow: hidden;
+      background: #dcd7cb;
+      cursor: crosshair;
+      touch-action: pan-y; /* swipe sideways to wash, up/down still scrolls */
+      user-select: none;
+      -webkit-user-select: none;
+    }
+    .wash canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+    #grime { transition: opacity 0.7s; }
+    .wash.done #grime { opacity: 0; }
+    #spray { pointer-events: none; }
+    .wash-bar {
+      position: absolute;
+      left: 16px;
+      right: 16px;
+      bottom: 16px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      padding: 12px 12px 12px 18px;
+      border-radius: var(--radius);
+      background: var(--black);
+      cursor: default;
+    }
+    .wash-bar p { flex: 1; font-weight: 600; line-height: 1.3; }
+    .wash-meter { height: 5px; margin-top: 8px; border-radius: 3px; background: #3a3a3a; overflow: hidden; }
+    .wash-meter i { display: block; height: 100%; background: var(--gold); transform: scaleX(0); transform-origin: left; }
+    .wash-bar button {
+      min-height: 46px;
+      padding: 8px 16px;
+      border: 2px solid var(--gold);
+      border-radius: 7px;
+      background: none;
+      color: var(--gold-soft);
+      font-weight: 700;
+      white-space: nowrap;
+    }
+    .wash-bar button:hover { background: var(--gold); color: var(--black); }
 
-  .nav-links.show {
-    display: flex;
-  }
-}
+    /* ---------- How it works ---------- */
+    .steps { background: var(--gold); color: var(--black); padding: 44px 0; }
+    .steps ol { display: grid; grid-template-columns: repeat(3, 1fr); gap: 36px; margin: 0; padding: 0; list-style: none; }
+    .steps li { display: grid; grid-template-columns: auto 1fr; gap: 0 18px; align-items: start; }
+    .steps b { grid-row: span 2; font: italic 800 4.6rem/0.8 var(--display); }
+    .steps p { font-weight: 500; line-height: 1.45; margin-top: 6px; }
+
+    /* ---------- Sections ---------- */
+    .section { padding: 96px 0; }
+    .section-header { max-width: 720px; margin-bottom: 44px; }
+    .section-header p { margin-top: 16px; font-size: 1.125rem; color: var(--muted); }
+
+    /* ---------- Services ---------- */
+    .services-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+    .card {
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      border: 2px solid transparent;
+      border-radius: var(--radius);
+      background: var(--black-soft);
+      transition: border-color 0.25s;
+    }
+    .card.picked { border-color: var(--gold); }
+    .card-image { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; background: #262626; }
+    .card-body { flex: 1; display: flex; flex-direction: column; padding: 24px; }
+    .card h3 { color: var(--gold); }
+    .card p { margin: 10px 0 22px; color: #e6e6e6; }
+    .pick {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      min-height: 50px;
+      margin-top: auto;
+      border: 2px solid rgba(255, 255, 255, 0.3);
+      border-radius: var(--radius);
+      background: none;
+      font-weight: 700;
+      transition: background-color 0.2s, border-color 0.2s, color 0.2s;
+    }
+    .pick::before { content: "+"; font-size: 1.5rem; line-height: 1; }
+    .pick:hover { border-color: var(--gold); color: var(--gold-soft); }
+    .picked .pick { background: var(--gold); border-color: var(--gold); color: var(--black); }
+    .picked .pick::before { content: "✓"; font-size: 1.1rem; }
+    .services-cta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      margin-top: 48px;
+    }
+    .services-cta p { flex: 1 1 380px; max-width: 42em; color: var(--muted); }
+
+    /* ---------- Our work: the freshly washed, light section ---------- */
+    .light { position: relative; overflow: hidden; padding-top: 190px; background: var(--white-soft); color: var(--black); }
+    .wash-edge { position: absolute; top: -1px; left: 0; width: 100%; min-width: 1000px; height: 130px; }
+    .light .section-header p { color: #444; }
+    .work-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+    .work-card { display: flex; flex-direction: column; overflow: hidden; border-radius: var(--radius); background: var(--white); }
+    .work-card:first-child { grid-column: span 2; grid-row: span 2; }
+    .work-open { position: relative; display: block; width: 100%; padding: 0; border: 0; background: #ddd; overflow: hidden; }
+    .work-open img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; transition: transform 0.5s; }
+    .work-card:first-child .work-open { flex: 1; min-height: 0; }
+    .work-card:first-child img { position: absolute; inset: 0; height: 100%; aspect-ratio: auto; }
+    .work-open:hover img { transform: scale(1.04); }
+    .work-open:focus-visible { outline-offset: -5px; }
+    .work-open span {
+      position: absolute;
+      right: 12px;
+      bottom: 12px;
+      padding: 7px 14px;
+      border-radius: 7px;
+      background: var(--black);
+      color: var(--white);
+      font-weight: 600;
+      font-size: 0.9375rem;
+    }
+    .work-body { padding: 20px 22px 24px; }
+    .work-body p { margin-top: 6px; color: #444; }
+
+    dialog {
+      width: min(94vw, 1200px);
+      max-width: none;
+      max-height: 94vh;
+      max-height: 94dvh;
+      padding: 0;
+      border: 0;
+      border-radius: var(--radius);
+      background: var(--black);
+      color: var(--white);
+    }
+    dialog::backdrop { background: rgba(0, 0, 0, 0.88); }
+    dialog img { width: 100%; height: min(74vh, 800px); object-fit: contain; background: #000; }
+    .viewer-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding: 14px 18px; }
+    .viewer-bar h3 { flex: 1 1 220px; }
+    .viewer-bar button { min-height: 46px; padding: 6px 18px; border: 2px solid rgba(255,255,255,0.3); border-radius: 7px; background: none; font-weight: 700; }
+    .viewer-bar button:hover { border-color: var(--gold); color: var(--gold-soft); }
+
+    /* ---------- Contact ---------- */
+    .contact-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 64px; align-items: start; }
+    .contact-copy > p { margin: 20px 0 36px; font-size: 1.125rem; color: var(--muted); }
+    .big-phone { display: inline-block; font: italic 800 clamp(3rem, 6vw, 4.6rem)/1 var(--display); color: var(--gold); white-space: nowrap; }
+    .big-phone:hover { color: var(--gold-soft); }
+    .contact-copy dl { margin: 32px 0 0; }
+    .contact-copy dt { color: var(--muted); font-size: 0.9375rem; }
+    .contact-copy dd { margin: 0 0 18px; font-weight: 600; overflow-wrap: anywhere; }
+    .contact-copy dd a { text-decoration: underline; text-decoration-color: var(--gold); text-underline-offset: 5px; }
+
+    form { display: grid; gap: 20px; padding: 34px; border-radius: var(--radius); background: var(--black-soft); border-top: 6px solid var(--gold); }
+    .field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .field { display: grid; gap: 7px; font-weight: 600; }
+    input[type="text"], input[type="email"], input[type="tel"], textarea {
+      width: 100%;
+      min-height: 52px;
+      padding: 12px 14px;
+      border: 2px solid #4a4a4a;
+      border-radius: 7px;
+      background: var(--black);
+      color: var(--white);
+      font: 400 1.0625rem/1.5 var(--body);
+    }
+    textarea { min-height: 130px; resize: vertical; }
+    input:focus, textarea:focus { border-color: var(--gold); outline: none; box-shadow: 0 0 0 4px rgba(199, 162, 74, 0.25); }
+    fieldset { min-width: 0; margin: 0; padding: 0; border: 0; }
+    legend { padding: 0; margin-bottom: 10px; font-weight: 600; }
+    .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+    .chips label { position: relative; cursor: pointer; }
+    .chips input { position: absolute; inset: 0; margin: 0; opacity: 0; cursor: pointer; }
+    .chips span { display: flex; align-items: center; min-height: 44px; padding: 6px 15px; border: 2px solid #4a4a4a; border-radius: 7px; font-weight: 500; }
+    .chips label:hover span { border-color: var(--gold); }
+    .chips input:checked + span { background: var(--gold); border-color: var(--gold); color: var(--black); font-weight: 700; }
+    .chips input:focus-visible + span { outline: 3px solid var(--gold-soft); outline-offset: 2px; }
+    .submit-note { font-size: 0.9375rem; color: var(--muted); }
+    .trap { display: none; }
+
+    .site-footer { border-top: 1px solid var(--border); padding: 30px 0; color: var(--muted); }
+    .footer-row { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; }
+
+    /* Call / quote bar that stays on screen on phones */
+    .phone-bar { display: none; }
+
+    /* ---------- Smaller screens ---------- */
+    @media (max-width: 1000px) {
+      .services-grid, .work-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .work-card:first-child { grid-row: auto; }
+      .work-card:first-child .work-open { flex: none; }
+      .work-card:first-child img { position: static; height: auto; aspect-ratio: 4 / 3; }
+      .work-card:last-child { grid-column: span 2; }
+      .contact-grid { grid-template-columns: minmax(0, 1fr); gap: 48px; }
+    }
+    @media (max-width: 940px) {
+      .nav { gap: 12px; min-height: 68px; }
+      .nav .button { display: none; }
+      .menu-toggle { display: block; }
+      .nav-links { display: none; position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; padding: 10px 4% 18px; background: var(--black); border-bottom: 1px solid var(--border); }
+      .nav-links.show { display: flex; }
+      .nav-links a { padding: 14px 0; font-size: 1.1875rem; }
+
+      .hero { grid-template-columns: minmax(0, 1fr); min-height: 0; }
+      .hero-copy { padding: 40px 4% 36px; }
+      .hero-copy p { margin: 18px 0 26px; }
+      .wash { min-height: 0; height: 400px; }
+      .steps ol { grid-template-columns: 1fr; gap: 28px; }
+      .steps b { min-width: 52px; }
+      .section { padding: 72px 0; }
+      .light { padding-top: 140px; }
+      .wash-edge { height: 90px; }
+
+      body { padding-bottom: calc(76px + env(safe-area-inset-bottom)); }
+      .phone-bar {
+        position: fixed;
+        z-index: 90;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        display: grid;
+        grid-template-columns: 1fr 1.4fr;
+        gap: 10px;
+        padding: 10px 4% calc(10px + env(safe-area-inset-bottom));
+        background: var(--black);
+        border-top: 1px solid var(--border);
+      }
+      .phone-bar .button { padding: 8px 12px; }
+    }
+    @media (max-width: 620px) {
+      .services-grid, .work-grid, .field-row { grid-template-columns: minmax(0, 1fr); }
+      .work-card:first-child, .work-card:last-child { grid-column: auto; }
+      .hero-copy .button { width: 100%; }
+      form { padding: 24px 18px; }
+      .brand b { font-size: 1.5rem; }
+      .wash-bar { left: 10px; right: 10px; bottom: 10px; gap: 12px; padding-left: 14px; font-size: 1rem; }
+      .services-cta .button { width: 100%; }
+      dialog img { height: min(60vh, 520px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition: none !important; }
+    }
   </style>
 </head>
 <body>
   <header class="site-header">
-    
     <div class="container nav">
-      <div class="brand">
-        <div class="brand-title">Pure Clean Pressure Washing</div>
-        <div class="brand-subtitle">High-End Exterior Cleaning in London, Ontario</div>
-      </div>
-<button class="menu-toggle" onclick="toggleMenu()">☰</button>
+      <a class="brand" href="#home">
+        <b>Pure Clean</b>
+        <span>Pressure Washing, London Ontario</span>
+      </a>
       <nav class="nav-links" id="mobileNav" aria-label="Main navigation">
-        <a href="#home">Home</a>
         <a href="#services">Services</a>
         <a href="#work">Our Work</a>
         <a href="#contact">Contact</a>
+        <a href="tel:5196366653">519-636-6653</a>
       </nav>
-
-      <a class="nav-cta" href="tel:5196366653">Call 519-636-6653</a>
+      <a class="button" href="#contact" data-quote>Get a free quote</a>
+      <button class="menu-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mobileNav">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
     </div>
   </header>
 
   <main>
     <section class="hero" id="home">
-      <div class="container">
-        <div class="hero-content">
-          <div class="eyebrow">Pure Clean Pressure Washing • London, Ontario</div>
-          <h1>Premium pressure washing that gives your property a cleaner, sharper, high-end look.</h1>
-          <p>
-            Pure Clean Pressure Washing delivers professional exterior cleaning for homeowners who want their property to look spotless, bright, and well maintained. From concrete and patios to decks, fences, and gutters, we help bring outdoor surfaces back to life.
+      <div class="hero-copy">
+        <h1>We wash <em>years of grime</em> off your home</h1>
+        <p>Pressure washing for driveways, decks, patios, fences, siding and gutters in London, Ontario. Tell us what needs cleaning and we’ll send you a free quote.</p>
+        <div class="button-row">
+          <a class="button" href="#contact">Get my free quote</a>
+          <a class="button outline" href="tel:5196366653">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+            Call 519-636-6653
+          </a>
+        </div>
+      </div>
+
+      <!-- Interactive driveway: visitors wash the grime off -->
+      <div class="wash" id="wash">
+        <canvas id="pavers" aria-hidden="true"></canvas>
+        <canvas id="grime" aria-hidden="true"></canvas>
+        <canvas id="spray" aria-hidden="true"></canvas>
+        <div class="wash-bar">
+          <p><span id="washText">Try it: wash this driveway</span>
+            <span class="wash-meter" style="display:block" aria-hidden="true"><i id="washMeter"></i></span>
           </p>
-
-          <div class="button-row">
-            <a class="button" href="#contact">Get Your Free Quote</a>
-            <a class="button-secondary" href="#services">View Services</a>
-          </div>
-
-          <div class="hero-info">
-            <span>Driveways</span>
-            <span>Decks & Patios</span>
-            <span>Walk Paths</span>
-            <span>Fences & Gates</span>
-            <span>Gutters & Eaves</span>
-            <span>Free Quotes</span>
-          </div>
-        </div>
+          <button type="button" id="washButton">Wash it for me</button>
         </div>
       </div>
     </section>
 
-    <section>
+    <section class="steps" aria-label="How it works">
       <div class="container">
-        <div class="quote-banner">
-          <div>
-            <h3>Free Quotes with a clean, premium finish.</h3>
-            <p>Serving London, Ontario with reliable pressure washing and exterior cleaning for homes that deserve to stand out.</p>
-          </div>
-          <a class="button" href="#contact">Request a Free Quote</a>
-        </div>
+        <ol>
+          <li><b aria-hidden="true">1</b><h3>Tell us what’s dirty</h3><p>Call us, or pick your services below and send the form.</p></li>
+          <li><b aria-hidden="true">2</b><h3>Get your free quote</h3><p>We’ll get back to you with a price and answer your questions.</p></li>
+          <li><b aria-hidden="true">3</b><h3>We wash it clean</h3><p>You get outdoor surfaces that look bright and cared for again.</p></li>
+        </ol>
       </div>
     </section>
 
-    <section id="services">
+    <section class="section" id="services">
       <div class="container">
         <div class="section-header">
-          <h2>Our Services</h2>
-          <p>
-            Pure Clean Ontario provides exterior cleaning services that improve curb appeal and help keep outdoor surfaces looking their best.
-          </p>
+          <h2>What needs a wash?</h2>
+          <p>Add everything you want cleaned and we’ll quote it all together.</p>
         </div>
 
         <div class="services-grid">
-          <article class="card">
-            <img class="card-image" src="walkway.png" alt="Before and after driveway cleaning" />
+          <article class="card" data-service="Driveways & walk paths">
+            <img class="card-image" src="walkway.png" alt="Before and after driveway cleaning" loading="lazy">
             <div class="card-body">
               <h3>Driveways & Walk Paths</h3>
-              <p>
-                We remove built-up dirt, grime, and surface stains from driveways and walk paths to leave them looking cleaner and brighter.
-              </p>
+              <p>We remove built-up dirt, grime and surface stains to leave your driveway and paths cleaner and brighter.</p>
+              <button class="pick" type="button">Add to my quote</button>
             </div>
           </article>
-
-          <article class="card">
-            <img class="card-image" src="deck.png" alt="Before and after deck cleaning" />
+          <article class="card" data-service="Decks & patios">
+            <img class="card-image" src="deck.png" alt="Before and after deck cleaning" loading="lazy">
             <div class="card-body">
               <h3>Decks & Patios</h3>
-              <p>
-                We clean outdoor living spaces carefully to help restore the look of decks and patios and make them more inviting.
-              </p>
+              <p>We clean outdoor living spaces carefully to help restore their look and make them inviting again.</p>
+              <button class="pick" type="button">Add to my quote</button>
             </div>
           </article>
-
-          <article class="card">
-            <img class="card-image" src="fence.png" alt="Fence pressure washing service" />
+          <article class="card" data-service="Fences & gates">
+            <img class="card-image" src="fence.png" alt="Fence pressure washing service" loading="lazy">
             <div class="card-body">
               <h3>Fences & Gates</h3>
-              <p>
-                We wash fences and gates to help remove weather marks, dirt, and buildup so the whole property looks more polished.
-              </p>
+              <p>We wash away weather marks, dirt and buildup so the whole property looks more polished.</p>
+              <button class="pick" type="button">Add to my quote</button>
             </div>
           </article>
-
-          <article class="card">
-            <img class="card-image" src="siding.png" alt="Home siding pressure washing" />
+          <article class="card" data-service="Siding & pressure washing">
+            <img class="card-image" src="siding.png" alt="Home siding pressure washing" loading="lazy">
             <div class="card-body">
-              <h3>Pressure Washing</h3>
-              <p>
-                Our pressure washing service is ideal for a range of outdoor surfaces that need a deep, professional clean.
-              </p>
+              <h3>Siding & Pressure Washing</h3>
+              <p>A deep, professional clean for siding and a range of other outdoor surfaces.</p>
+              <button class="pick" type="button">Add to my quote</button>
             </div>
           </article>
-
-          <article class="card">
-            <img class="card-image" src="gutters.png" alt="Before and after gutter cleaning" />
+          <article class="card" data-service="Gutters & eaves">
+            <img class="card-image" src="gutters.png" alt="Before and after gutter cleaning" loading="lazy">
             <div class="card-body">
               <h3>Gutters & Eaves</h3>
-              <p>
-                We clean gutters and eaves to help improve appearance and clear away leaves, dirt, and buildup from the exterior.
-              </p>
+              <p>We clear away leaves, dirt and buildup, and clean up how your gutters and eaves look from the street.</p>
+              <button class="pick" type="button">Add to my quote</button>
             </div>
           </article>
-
-          <article class="card">
-            <img class="card-image" src="patio.png"alt="Patio pressure washing service" />
+          <article class="card" data-service="Full home exterior">
+            <img class="card-image" src="patio.png" alt="Patio pressure washing service" loading="lazy">
             <div class="card-body">
               <h3>Residential Exterior Cleaning</h3>
-              <p>
-                From front entrances to backyard surfaces, we help homeowners keep outdoor spaces looking neat, fresh, and cared for.
-              </p>
+              <p>From front entrances to backyard surfaces, we help keep your outdoor spaces neat and fresh.</p>
+              <button class="pick" type="button">Add to my quote</button>
             </div>
           </article>
         </div>
 
-        <div class="about-strip">
-          <p>
-            Based in <strong>London, Ontario</strong>, Pure Clean Pressure Washing focuses on premium exterior cleaning with strong attention to detail and a clean, polished finish. Whether you need your driveway brightened, your deck refreshed, your patio cleaned, or your gutters and eaves cleared out, we deliver results that make your home look cared for.
-          </p>
+        <div class="services-cta">
+          <p>Based in London, Ontario, Pure Clean Pressure Washing focuses on premium exterior cleaning with strong attention to detail and a clean, polished finish.</p>
+          <a class="button" href="#contact" data-quote>Get a free quote</a>
         </div>
       </div>
     </section>
 
-    <section id="work">
+    <section class="section light" id="work">
+      <!-- Washed strokes running into the dark section above -->
+      <svg class="wash-edge" viewBox="0 0 1440 130" preserveAspectRatio="none" aria-hidden="true">
+        <path fill="#0f0f0f" d="M0 0H1440V52C1440 88 1350 88 1350 52V84C1350 124 1255 124 1255 84V40C1255 74 1170 74 1170 40V96C1170 136 1068 136 1068 96V58C1068 94 980 94 980 58V30C980 66 890 66 890 30V78C890 118 792 118 792 78V46C792 82 700 82 700 46V92C700 132 600 132 600 92V60C600 96 512 96 512 60V34C512 68 424 68 424 34V82C424 122 326 122 326 82V50C326 86 236 86 236 50V94C236 134 134 134 134 94V44C134 80 48 80 48 44V70C48 96 0 96 0 70Z"/>
+      </svg>
       <div class="container">
         <div class="section-header">
-          <h2>Work We’ve Done</h2>
-          <p>
-            A few real before-and-after results showing the difference professional pressure washing and exterior cleaning can make.
-          </p>
+          <h2>See the difference</h2>
+          <p>Real before-and-after results from our jobs. Tap any photo to see it full size.</p>
         </div>
 
         <div class="work-grid">
           <article class="work-card">
-            <img class="work-image" src="patio1banda.png" alt="Before and after patio cleaning" />
-            <div class="work-card-body">
-              <h3>Patio Brick Cleaning</h3>
-              <p>Built-up dirt and surface staining were removed to bring back a much cleaner, brighter look.</p>
-            </div>
+            <button class="work-open" type="button"><img src="patio1banda.png" alt="Before and after patio cleaning" loading="lazy"><span>View full photo</span></button>
+            <div class="work-body"><h3>Patio Brick Cleaning</h3><p>Built-up dirt and surface staining were removed to bring back a much cleaner, brighter look.</p></div>
           </article>
-
           <article class="work-card">
-            <img class="work-image" src="patio2banda.png" alt="Before and after walkway cleaning" />
-            <div class="work-card-body">
-              <h3>Concrete Walkway Refresh</h3>
-              <p>This walkway was lifted from dull and stained to a cleaner finish that instantly improved curb appeal.</p>
-            </div>
+            <button class="work-open" type="button"><img src="patio2banda.png" alt="Before and after walkway cleaning" loading="lazy"><span>View</span></button>
+            <div class="work-body"><h3>Concrete Walkway Refresh</h3><p>From dull and stained to a finish that lifted the home’s curb appeal.</p></div>
           </article>
-
           <article class="work-card">
-            <img class="work-image" src="deckbanda.png" alt="Before and after deck pressure washing" />
-            <div class="work-card-body">
-              <h3>Deck Pressure Washing</h3>
-              <p>We cleaned away dark buildup and weathering so the deck looked fresher and far more inviting.</p>
-            </div>
+            <button class="work-open" type="button"><img src="deckbanda.png" alt="Before and after deck pressure washing" loading="lazy"><span>View</span></button>
+            <div class="work-body"><h3>Deck Pressure Washing</h3><p>Dark buildup and weathering cleaned away for a fresher, more inviting deck.</p></div>
           </article>
-
           <article class="work-card">
-            <img class="work-image" src="guttersbenda2.jpg" />
-            <div class="work-card-body">
-              <h3>Gutter & Eaves Cleaning</h3>
-              <p>Leaves, buildup, and clogged debris were cleared out to restore flow and improve the home’s appearance.</p>
-            </div>
+            <button class="work-open" type="button"><img src="guttersbenda2.jpg" alt="Gutter and eaves cleaning results" loading="lazy"><span>View</span></button>
+            <div class="work-body"><h3>Gutter & Eaves Cleaning</h3><p>Leaves, buildup and clogged debris were cleared out to restore flow.</p></div>
           </article>
-
           <article class="work-card">
-            <img class="work-image" src="drivewaybanda.png" alt="Before and after driveway cleaning" />
-            <div class="work-card-body">
-              <h3>Driveway Surface Cleaning</h3>
-              <p>Pressure washing removed years of grime and made the surface look much cleaner and more even.</p>
-            </div>
+            <button class="work-open" type="button"><img src="drivewaybanda.png" alt="Before and after driveway cleaning" loading="lazy"><span>View</span></button>
+            <div class="work-body"><h3>Driveway Surface Cleaning</h3><p>Years of grime removed for a cleaner, more even surface.</p></div>
           </article>
-
           <article class="work-card">
-            <img class="work-image" src="guttersbanda.png" alt="Before and after gutter cleaning results" />
-            <div class="work-card-body">
-              <h3>Detailed Gutter Results</h3>
-              <p>Before-and-after results that show the difference a full gutter clean can make around the home.</p>
-            </div>
+            <button class="work-open" type="button"><img src="guttersbanda.png" alt="Before and after gutter cleaning results" loading="lazy"><span>View</span></button>
+            <div class="work-body"><h3>Detailed Gutter Results</h3><p>The difference a full gutter clean can make around the home.</p></div>
           </article>
         </div>
       </div>
     </section>
 
-    <section id="contact">
-      <div class="container">
-        <div class="section-header">
-          <h2>Get a Free Quote</h2>
-          <p>
-            Send us your details below and we’ll get back to you with a free quote or answer any questions you have.
-          </p>
+    <section class="section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-copy">
+          <h2>Get your free quote</h2>
+          <p>Send us the details and we’ll get back to you as soon as possible. Would you rather talk? Give us a call.</p>
+          <a class="big-phone" href="tel:5196366653">519-636-6653</a>
+          <dl>
+            <dt>Email</dt>
+            <dd><a href="mailto:purecleanontario@gmail.com">purecleanontario@gmail.com</a></dd>
+            <dt>Location</dt>
+            <dd>London, Ontario, Canada</dd>
+          </dl>
         </div>
 
-        <div class="contact-grid">
-          <div class="contact-panel">
-            <h3>Get in touch</h3>
-            <p>
-              Reach out today and we will get back to you as soon as possible.
-            </p>
-
-            <div class="contact-list">
-              <div class="contact-item">
-                <strong>Phone</strong>
-                <a href="tel:5196366653">519-636-6653</a>
-              </div>
-              <div class="contact-item">
-                <strong>Email</strong>
-                <a href="mailto:purecleanontario@gmail.com">purecleanontario@gmail.com</a>
-              </div>
-              <div class="contact-item">
-                <strong>Location</strong>
-                London, Ontario, Canada
-              </div>
-            </div>
+        <form action="https://formsubmit.co/purecleanontario@gmail.com" method="POST">
+          <fieldset>
+            <legend>What would you like cleaned?</legend>
+            <div class="chips" id="chips"></div>
+          </fieldset>
+          <div class="field-row">
+            <label class="field">Name <input type="text" name="name" autocomplete="name" required></label>
+            <label class="field">Phone <input type="tel" name="phone" autocomplete="tel" required></label>
           </div>
+          <label class="field">Email <input type="email" name="email" autocomplete="email" required></label>
+          <label class="field">Tell us about the job <textarea name="message" placeholder="For example: two-car driveway and a back deck" required></textarea></label>
 
-          <div class="contact-form-wrap">
-            <h3>Request your free quote</h3>
-            <form action="https://formsubmit.co/purecleanontario@gmail.com" method="POST">
-              <div class="field-row">
-                <input type="text" name="name" placeholder="Your name" required />
-                <input type="email" name="email" placeholder="Your email" required />
-              </div>
+          <input type="hidden" name="services" id="servicesField" value="None selected">
+          <input type="hidden" name="_subject" value="New Website Inquiry - Pure Clean Ontario">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_captcha" value="false">
+          <input class="trap" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
 
-              <input type="tel" name="phone" placeholder="Your phone number" required />
-              <textarea name="message" placeholder="Your message" required></textarea>
-
-              <input type="hidden" name="_subject" value="New Website Inquiry - Pure Clean Ontario" />
-              <input type="hidden" name="_template" value="table" />
-              <input type="hidden" name="_captcha" value="false" />
-
-              <button class="button" type="submit">Submit</button>
-              <p class="submit-note">Messages are set up to send to purecleanontario@gmail.com through FormSubmit.</p>
-            </form>
-          </div>
-        </div>
+          <button class="button" type="submit">Send my quote request</button>
+          <p class="submit-note">Quotes are free. We’ll get back to you as soon as possible.</p>
+        </form>
       </div>
     </section>
   </main>
@@ -842,26 +601,344 @@ html, body {
   <footer class="site-footer">
     <div class="container footer-row">
       <div>© 2026 Pure Clean Pressure Washing</div>
-      <div>London, Ontario, Canada • 519-636-6653</div>
+      <div>London, Ontario, Canada, <a href="tel:5196366653">519-636-6653</a></div>
     </div>
   </footer>
 
-  <!--
-    IMPORTANT:
-    If you move this website to normal hosting, put your images in the same project folder or an images folder.
-    Then change image paths like this:
-    src="images/driveway-before-after.png"
+  <div class="phone-bar">
+    <a class="button outline" href="tel:5196366653">Call now</a>
+    <a class="button" href="#contact" data-quote>Get a free quote</a>
+  </div>
 
-    RIGHT NOW these images point to the files you sent in this chat.
+  <dialog id="viewer" aria-labelledby="viewerTitle">
+    <img id="viewerImg" alt="">
+    <div class="viewer-bar">
+      <h3 id="viewerTitle"></h3>
+      <button type="button" data-step="-1">Previous</button>
+      <button type="button" data-step="1">Next</button>
+      <button type="button" data-close>Close</button>
+    </div>
+  </dialog>
 
-    FORM NOTE:
-    FormSubmit usually sends a one-time confirmation email to purecleanontario@gmail.com.
-    Confirm it once and then your form submissions should work.
-  -->
   <script>
-function toggleMenu() {
-  document.getElementById("mobileNav").classList.toggle("show");
-}
-</script>
+  /* ---------- Menu ---------- */
+  (function () {
+    const nav = document.getElementById("mobileNav");
+    const toggle = document.querySelector(".menu-toggle");
+    const set = open => { nav.classList.toggle("show", open); toggle.setAttribute("aria-expanded", open); };
+    toggle.addEventListener("click", () => set(!nav.classList.contains("show")));
+    nav.addEventListener("click", e => { if (e.target.closest("a")) set(false); });
+  })();
+
+  /* ---------- Pick services, carried into the quote form ---------- */
+  (function () {
+    const cards = [...document.querySelectorAll("[data-service]")];
+    const chips = document.getElementById("chips");
+    const field = document.getElementById("servicesField");
+
+    const boxes = cards.map(card => {
+      const label = document.createElement("label");
+      const box = document.createElement("input");
+      const text = document.createElement("span");
+      box.type = "checkbox";
+      box.autocomplete = "off";
+      text.textContent = card.dataset.service;
+      label.append(box, text);
+      chips.append(label);
+      box.addEventListener("change", update);
+      card.querySelector(".pick").addEventListener("click", () => { box.checked = !box.checked; update(); });
+      return box;
+    });
+
+    function update() {
+      const picked = cards.filter((card, i) => {
+        card.classList.toggle("picked", boxes[i].checked);
+        card.querySelector(".pick").textContent = boxes[i].checked ? "Added to my quote" : "Add to my quote";
+        return boxes[i].checked;
+      }).map(card => card.dataset.service);
+      field.value = picked.join(", ") || "None selected";
+      document.querySelectorAll("[data-quote]").forEach(a => {
+        a.textContent = picked.length ? "Quote my " + picked.length + (picked.length > 1 ? " services" : " service") : "Get a free quote";
+      });
+    }
+  })();
+
+  /* ---------- Photo viewer ---------- */
+  (function () {
+    const viewer = document.getElementById("viewer");
+    const img = document.getElementById("viewerImg");
+    const title = document.getElementById("viewerTitle");
+    const cards = [...document.querySelectorAll(".work-card")];
+    let at = 0;
+    function show(i) {
+      at = (i + cards.length) % cards.length;
+      const source = cards[at].querySelector("img");
+      img.src = source.src;
+      img.alt = source.alt;
+      title.textContent = cards[at].querySelector("h3").textContent;
+    }
+    cards.forEach((card, i) => card.querySelector(".work-open").addEventListener("click", () => { show(i); viewer.showModal(); }));
+    viewer.addEventListener("click", e => {
+      if (e.target === viewer || e.target.closest("[data-close]")) viewer.close();
+      const step = e.target.closest("[data-step]");
+      if (step) show(at + Number(step.dataset.step));
+    });
+    viewer.addEventListener("keydown", e => {
+      if (e.key === "ArrowLeft") show(at - 1);
+      if (e.key === "ArrowRight") show(at + 1);
+    });
+  })();
+
+  /* ---------- Wash the driveway ---------- */
+  (function () {
+    const wash = document.getElementById("wash");
+    const [pavers, grime, spray] = ["pavers", "grime", "spray"].map(id => document.getElementById(id));
+    const p = pavers.getContext("2d"), g = grime.getContext("2d"), s = spray.getContext("2d");
+    const text = document.getElementById("washText");
+    const meter = document.getElementById("washMeter");
+    const button = document.getElementById("washButton");
+    const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const tiny = document.createElement("canvas");
+    tiny.width = tiny.height = 32;
+    const t = tiny.getContext("2d", { willReadFrequently: true });
+
+    let W, H, R, brush, startAlpha, last = null, target = null, sprayUntil = 0;
+    let drops = [], auto = null, running = false, done = false, lastMeasure = 0;
+
+    function setup() {
+      W = wash.clientWidth;
+      H = wash.clientHeight;
+      R = Math.max(34, Math.min(W, H) * 0.115);
+      const dpr = Math.min(devicePixelRatio || 1, 2);
+      for (const c of [pavers, grime, spray]) {
+        c.width = W * dpr;
+        c.height = H * dpr;
+        c.getContext("2d").setTransform(dpr, 0, 0, dpr, 0, 0);
+      }
+      brush = document.createElement("canvas");
+      brush.width = brush.height = R * 2;
+      const b = brush.getContext("2d");
+      const fade = b.createRadialGradient(R, R, R * 0.55, R, R, R);
+      fade.addColorStop(0, "rgba(0,0,0,1)");
+      fade.addColorStop(1, "rgba(0,0,0,0)");
+      b.fillStyle = fade;
+      b.fillRect(0, 0, R * 2, R * 2);
+      drawPavers();
+      drawGrime();
+    }
+
+    function drawPavers() {
+      const bw = Math.max(74, W / 7), bh = bw / 2;
+      p.fillStyle = "#b9b3a5";
+      p.fillRect(0, 0, W, H);
+      for (let row = 0, y = 0; y < H; row++, y += bh) {
+        for (let x = row % 2 ? -bw / 2 : 0; x < W; x += bw) {
+          p.fillStyle = "hsl(42 18% " + (84 + Math.random() * 9) + "%)";
+          p.fillRect(x + 1.5, y + 1.5, bw - 3, bh - 3);
+        }
+      }
+      for (let i = 0; i < W * H / 180; i++) {
+        p.fillStyle = Math.random() < 0.5 ? "rgba(0,0,0,.07)" : "rgba(255,255,255,.35)";
+        p.fillRect(Math.random() * W, Math.random() * H, 1.5, 1.5);
+      }
+      // Lettering stencilled on the clean stone
+      const font = getComputedStyle(document.documentElement).getPropertyValue("--display");
+      const fit = (word, width, y, colour) => {
+        p.font = "italic 800 100px " + font;
+        p.font = "italic 800 " + 100 * width / p.measureText(word).width + "px " + font;
+        p.fillStyle = colour;
+        p.fillText(word, W / 2, y);
+      };
+      const width = Math.min(W * 0.8, H * 0.95);
+      p.textAlign = "center";
+      p.textBaseline = "alphabetic";
+      p.globalAlpha = 0.9;
+      fit("CLEAN", width, H * 0.40 + width * 0.12, "#0f0f0f");
+      fit("519-636-6653", width * 0.97, H * 0.40 + width * 0.34, "#7d6120");
+      p.globalAlpha = 1;
+    }
+
+    function drawGrime() {
+      done = false;
+      wash.classList.remove("done");
+      g.globalCompositeOperation = "source-over";
+      g.clearRect(0, 0, W, H);
+      g.fillStyle = "rgba(49,44,34,.94)";
+      g.fillRect(0, 0, W, H);
+      g.globalCompositeOperation = "source-atop";
+      for (let i = 0; i < 70; i++) {
+        const x = Math.random() * W, y = Math.random() * H, r = 30 + Math.random() * W * 0.2;
+        const blot = g.createRadialGradient(x, y, 0, x, y, r);
+        const c = ["18,16,12", "78,68,48", "38,38,26"][i % 3];
+        blot.addColorStop(0, "rgba(" + c + ",.38)");
+        blot.addColorStop(1, "rgba(" + c + ",0)");
+        g.fillStyle = blot;
+        g.fillRect(x - r, y - r, r * 2, r * 2);
+      }
+      for (let i = 0; i < W * H / 60; i++) {
+        g.fillStyle = Math.random() < 0.6 ? "rgba(8,7,5,.4)" : "rgba(150,135,100,.2)";
+        const d = Math.random() * 2.6;
+        g.fillRect(Math.random() * W, Math.random() * H, d, d);
+      }
+      startAlpha = alpha();
+      report(0);
+      text.textContent = "Try it: wash this driveway";
+      button.textContent = "Wash it for me";
+    }
+
+    function alpha() {
+      t.clearRect(0, 0, 32, 32);
+      t.drawImage(grime, 0, 0, 32, 32);
+      const d = t.getImageData(0, 0, 32, 32).data;
+      let sum = 0;
+      for (let i = 3; i < d.length; i += 4) sum += d[i];
+      return sum;
+    }
+    function report(part) { meter.style.transform = "scaleX(" + part + ")"; }
+
+    function clean(x, y) {
+      if (done) return;
+      const from = last || { x, y };
+      const steps = Math.max(1, Math.ceil(Math.hypot(x - from.x, y - from.y) / (R / 4)));
+      g.globalCompositeOperation = "destination-out";
+      for (let i = 1; i <= steps; i++) {
+        g.drawImage(brush, from.x + (x - from.x) * i / steps - R, from.y + (y - from.y) * i / steps - R);
+      }
+      last = { x, y };
+    }
+
+    function finish() {
+      done = true;
+      auto = null;
+      report(1);
+      wash.classList.add("done");
+      text.textContent = "Spotless. Now let’s do yours!";
+      button.textContent = "Make it dirty again";
+    }
+
+    function measure(now) {
+      if (done || now - lastMeasure < 180) return;
+      lastMeasure = now;
+      const part = 1 - alpha() / startAlpha;
+      report(part);
+      if (part > 0.86) finish();
+    }
+
+    // Wash back and forth between two heights
+    function passes(top, bottom, ms) {
+      const rows = Math.max(2, Math.ceil((bottom - top) / (R * 1.25)));
+      auto = { start: performance.now(), ms, at(k) {
+        const r = Math.min(rows - 1, Math.floor(k * rows)), f = k * rows - r;
+        return { x: (r % 2 ? 1 - f : f) * W, y: top + (bottom - top) * r / (rows - 1) };
+      } };
+      last = null;
+      start();
+    }
+
+    function drawSpray(now) {
+      s.clearRect(0, 0, W, H);
+      if (target && now < sprayUntil) {
+        const { x, y } = target, nx = x + R * 1.5, ny = y + R * 1.7;
+        // water fan
+        const jet = s.createLinearGradient(nx, ny, x, y);
+        jet.addColorStop(0, "rgba(255,255,255,.95)");
+        jet.addColorStop(1, "rgba(255,255,255,.3)");
+        s.fillStyle = jet;
+        s.beginPath();
+        s.moveTo(nx, ny);
+        s.lineTo(x - R * 0.6, y + R * 0.5);
+        s.lineTo(x + R * 0.6, y - R * 0.5);
+        s.fill();
+        // wand
+        s.lineCap = "round";
+        for (const [w, c, a, b] of [[9, "#0f0f0f", 0, 14], [13, "#c7a24a", 0, 0.7], [17, "#0f0f0f", 3.2, 14]]) {
+          s.strokeStyle = c;
+          s.lineWidth = w;
+          s.beginPath();
+          s.moveTo(nx + R * a, ny + R * a * 1.13);
+          s.lineTo(nx + R * b, ny + R * b * 1.13);
+          s.stroke();
+        }
+        for (let i = 0; i < 5; i++) {
+          const angle = Math.random() * Math.PI * 2, v = 1 + Math.random() * 4;
+          drops.push({ x: x + (Math.random() - 0.5) * R, y: y + (Math.random() - 0.5) * R, vx: Math.cos(angle) * v - 1, vy: Math.sin(angle) * v - 1.5, life: 1 });
+        }
+      }
+      drops = drops.filter(d => (d.life -= 0.035) > 0);
+      for (const d of drops) {
+        d.x += d.vx;
+        d.y += d.vy;
+        d.vy += 0.14;
+        s.fillStyle = "rgba(255,255,255," + d.life * 0.9 + ")";
+        s.beginPath();
+        s.arc(d.x, d.y, 1 + d.life * 2, 0, 7);
+        s.fill();
+      }
+    }
+
+    function frame(now) {
+      if (auto) {
+        const k = Math.max(0, (now - auto.start) / auto.ms);
+        if (k >= 1) { auto = null; last = null; }
+        else {
+          target = auto.at(k);
+          clean(target.x, target.y);
+          sprayUntil = now + 60;
+        }
+      }
+      measure(now);
+      drawSpray(now);
+      running = !!auto || drops.length > 0 || now < sprayUntil;
+      if (running) requestAnimationFrame(frame);
+    }
+    function start() { if (!running) { running = true; requestAnimationFrame(frame); } }
+
+    wash.addEventListener("pointermove", e => {
+      if (e.target.closest(".wash-bar")) { last = null; return; }
+      const box = wash.getBoundingClientRect();
+      if (auto) { auto = null; last = null; }
+      target = { x: e.clientX - box.left, y: e.clientY - box.top };
+      clean(target.x, target.y);
+      sprayUntil = calm ? 0 : performance.now() + 140;
+      start();
+    });
+    for (const type of ["pointerleave", "pointerup", "pointercancel"]) wash.addEventListener(type, () => { last = null; });
+
+    button.addEventListener("click", () => {
+      if (done) drawGrime();
+      else if (calm) finish();
+      else passes(R * 0.4, H - R * 0.4, 3800);
+    });
+
+    function intro() {
+      const y = H * 0.40;
+      if (calm) {
+        last = { x: 0, y };
+        clean(W, y);
+        last = null;
+        report(1 - alpha() / startAlpha);
+      } else passes(y - R * 0.9, y + Math.min(W * 0.8, H * 0.95) * 0.34, 3000);
+    }
+
+    let begun = false;
+    function begin() {
+      if (begun) return;
+      begun = true;
+      setup();
+      intro();
+      let width = W;
+      addEventListener("resize", () => {
+        if (wash.clientWidth === width) return; // ignore phone address bar changes
+        width = wash.clientWidth;
+        auto = null;
+        setup();
+        intro();
+      });
+    }
+    // Wait briefly for the lettering font, but never hold the page up for it
+    if (document.fonts) document.fonts.load("italic 800 40px 'Barlow Condensed'").then(begin, begin);
+    setTimeout(begin, 1200);
+  })();
+  </script>
 </body>
 </html>
